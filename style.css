@@ -1,0 +1,43 @@
+
+/* סגנון ברירת מחדל למחשב שולחני (Desktop) */
+
+#ab {
+    font-size: 16px; /* קטן יותר במחשב */
+    color: red;      /* אדום במחשב */
+    text-align: center; /* כדי שזה ייראה יפה יותר */
+    padding: 20px;
+    margin: 50px auto;
+    border: 1px solid #ccc;
+    max-width: 800px; /* מגביל את הרוחב המקסימלי במחשב */
+}
+
+/* Media Query למכשירים ניידים (טלפונים, טאבלטים קטנים) */
+/* הסגנונות בתוך בלוק זה יופעלו רק כאשר רוחב המסך קטן או שווה ל-768px */
+
+@media screen and (max-width: 768px) {
+    #ab {
+        font-size: 28px; /* גדול יותר בטלפון (אפשר לשנות את הגודל הזה) */
+        color: blue;     /* כחול בטלפון */
+    }
+}
+
+/* *************************************************************************************************************** */
+
+.container{
+background-color: rgb(146, 146, 221);
+width: 500px;
+height: 250px;
+display: flex;
+justify-content: space-between;
+}
+
+.subcon3 div{
+display:none;
+flex-direction: column;
+
+}
+
+.subcon3:hover div{
+    display: flex;
+    flex-direction: column;
+} 

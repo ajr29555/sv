@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"> <!-- מומלץ להוסיף את שפת הדף וכיוון הכתיבה -->
+<head>
+    <meta charset="UTF-8">
+    <!-- חשוב מאוד עבור עיצוב רספונסיבי! -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דוגמת עיצוב רספונסיבי</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+#ab {
+    font-size: 16px; /* קטן יותר במחשב */
+    color: red;      /* אדום במחשב */
+    text-align: center; /* כדי שזה ייראה יפה יותר */
+    padding: 20px;
+    margin: 50px auto;
+    border: 1px solid #ccc;
+    max-width: 800px; /* מגביל את הרוחב המקסימלי במחשב */
+}
+
+@media screen and (max-width: 768px) {
+    #ab {
+        font-size: 28px; /* גדול יותר בטלפון (אפשר לשנות את הגודל הזה) */
+        color: blue;     /* כחול בטלפון */
+        /* אפשר להוסיף כאן גם שינויים אחרים אם תרצה */
+    }
+}
+
+
+</style>
+
+</head>
+<body>
+    <p id="ab">
+        יש לי את כל הכסף בעולם
+    </p>
+
+
+<!-- ************************************************************************************************************************** -->
+
+<div class="container">
+    <div class="subcon1">item 1</div>
+    <div class="subcon2">item 2</div>
+    <div class="subcon3">item 3
+        <div class="subsubcon1">subitem1</div>
+        <div class="subsubcon2">subitem2</div>
+        <div class="subsubcon3">subitem3</div>
+    </div>
+    <div class="subcon4">item 4</div>
+    <div class="subcon5">item 5</div>
+    <div class="subcon6">item 6</div>
+     
+
+</div>
+
+
+
+</body>
+</html>

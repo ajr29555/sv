@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"> <!-- מומלץ להוסיף את שפת הדף וכיוון הכתיבה -->
+<head>
+    <meta charset="UTF-8">
+    <!-- חשוב מאוד עבור עיצוב רספונסיבי! -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דוגמת עיצוב רספונסיבי</title>
+    <style>
+        .container{
+            background-color: rgb(146, 146, 221);
+            width: 100%;
+            height: 250px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .right-section{
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .left-section{
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .subcon3 div{
+            display:none;
+            flex-direction: column;
+        }
+
+        .subcon3:hover div{
+            display: flex;
+            flex-direction: column;
+        } 
+    </style>
+</head>
+<body>
+    <p id="ab">
+        יש לי את כל הכסף בעולם
+    </p>
+
+<!-- ************************************************************************************************************************** -->
+<!-- Part 2 -->
+<div class="container">
+    <div class="right-section">
+        <div class="subcon1">item 1</div>
+        <div class="subcon2">item 2</div>
+        <div class="subcon3">item 3
+            <div class="subsubcon1">subitem1</div>
+            <div class="subsubcon2">subitem2</div>
+            <div class="subsubcon3">subitem3</div>
+        </div>
+        <div class="subcon4">item 4</div>
+        <div class="subcon5">item 5</div>
+        <div class="subcon6">item 6</div>
+    </div>
+    <div class="left-section">
+        <div class="subcon7">item 7</div>
+        <div class="subcon8">item 8</div>
+        <div class="subcon9">item 9</div>
+    </div>
+</div>
+
+</body>
+</html>
